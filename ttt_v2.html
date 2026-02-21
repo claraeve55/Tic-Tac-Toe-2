@@ -7,6 +7,7 @@
       body {
         font-family: "Gotham", "Helvetica Neue", Helvetica, Arial, "sans-serif";
         margin: 1rem;
+        text-align: center;
       }
 
       h1 {
@@ -35,6 +36,12 @@
         color: white;
       }
 
+      .turn-indicator {
+        border: 1px solid black;
+        display: inline-block;
+        padding: 10px;
+      }
+      
       .board {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
@@ -59,13 +66,18 @@
     </header>
     <div class="turn-indicator"><p>X's turn</p></div>
     <div class="board">
-      <script>
+<script>
         const NUM_SQUARES = 9;
         for (i = 0; i < NUM_SQUARES; i++) {
           id = "sq" + i;
           document.write("<div class='square' id='" + id + "'></div>");
         }
       </script>
+         <script>
+  document.getElementById("sq3").innerHTML = "X";
+  document.getElementById("sq4").innerHTML = "X";
+  document.getElementById("sq5").innerHTML = "O";
+</script>
     </div>
     <div class="button">
       <button>Start Game</button>
